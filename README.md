@@ -68,3 +68,19 @@ final_state = app.invoke(inputs)
 # Display the final, formatted report
 Markdown(final_state["final_response"])
 ```
+
+## Demo
+
+The agent autonomously determines which data sources to query based on the user's question. Below is an example of the agent in action:
+
+### Data Sources Fetched
+
+![Agent Sources Fetched](demo_images/agent_sources_fetched.png)
+
+The agent calls all three tools to gather comprehensive data from the Databricks Lakehouse, Yahoo Finance API, and EIA API.
+
+### Final Agent Response
+
+![Agent Response](demo_images/agent_response.png)
+
+The agent synthesizes the data from all sources into a structured report with explicit source attribution and a data-driven recommendation.
