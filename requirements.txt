@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langgraph
+yfinance
+pandas
+requests
+pyspark
+python-dotenv
